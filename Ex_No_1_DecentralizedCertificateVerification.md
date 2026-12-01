@@ -39,5 +39,8 @@ High-Level Overview:
 ● Enables quick verification by employers or other institutions.
 ● Shows how blockchain can be used in education and credential verification.
 ```
-# Result:
+# output:
+<img width="1476" height="738" alt="WhatsApp Image 2026-12-01 at 10 19 58 PM" src="https://github.com/user-attachments/assets/633bc544-f21f-4a62-b797-ed2bf1a4127c" />
 
+# Result:
+Thus a smart contract that tracks the supply chain of luxury goods ensuring authenticaly is executed sucessfully
